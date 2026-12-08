@@ -8,5 +8,6 @@ public class Calculation{
         System.out.println("Subtraction "+ a + " - "+b+" = "+(a-b));
         System.out.println("Multiplication "+ a+ " * "+b+" = "+(a*b));
         System.out.println("Division "+ a+" / "+b+" = "+ (a/b));
+        System.out.println("Modulus "+a+"%"+b+" = "+(a%b));
 
     }}
